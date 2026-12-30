@@ -4,17 +4,15 @@
 
   <!-- Quick Download Badges -->
   <p>
-    <a href="https://github.com">
+    <a href="https://github.com/garden-36/cybervault-cli/releases/download/v1.0.0/CyberVault-Setup.msi">
       <img src="https://shields.io" alt="Download MSI" />
     </a>
-    <a href="https://github.com">
+    <a href="https://github.com/garden-36/cybervault-cli/releases/download/v1.0.0/install.ps1">
       <img src="https://shields.io" alt="Download PS1" />
     </a>
   </p>
 
   <p>
-    <img src="https://shields.io" alt="Version" />
-    <img src="https://shields.io" alt="Python" />
     <img src="https://shields.io" alt="License" />
   </p>
 </div>
@@ -23,8 +21,8 @@
 
 ### 📥 Quick Install (Windows)
 
-* **MSI Installer:** Download [`CyberVault-Setup.msi`](https://github.com) and run the setup wizard.
-* **PowerShell Script (`.ps1`):** Download [`install.ps1`](https://github.com) directly or run this one-liner in PowerShell:
+* **MSI Installer:** Download [`CyberVault-Setup.msi`](https://github.com/garden-36/cybervault-cli/releases/download/v1.0.0/CyberVault-Setup.msi) and run the setup wizard.
+* **PowerShell Script (`.ps1`):** Download [`install.ps1`](https://github.com/garden-36/cybervault-cli/releases/download/v1.0.0/install.ps1) directly or run this one-liner in PowerShell:
   ```powershell
   irm https://github.com | iex
   ```
@@ -41,7 +39,7 @@
 ### 🛠️ Manual Installation (From Source)
 
 ```bash
-git clone https://github.com
+git clone https://github.com/garden-36/cybervault-cli/releases/
 cd cybervault-cli
 pip install -r requirements.txt
 python src/main.py keygen
